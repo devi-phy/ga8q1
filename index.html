@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+		<title>Quarterly Earnings Report</title>
+
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reset.min.css">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.min.css">
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/theme/black.min.css">
+
+		<!-- Theme used for syntax highlighted code -->
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/plugin/highlight/monokai.min.css">
+	</head>
+	<body>
+		<div class="reveal">
+			<div class="slides">
+				<section>
+					<h1>Quarterly Earnings Report</h1>
+					<p>Presented by 23f3004196@ds.study.iitm.ac.in</p>
+				</section>
+
+				<section data-markdown>
+					<textarea data-template>
+						## Agenda
+						- Financial Highlights
+						- Key Achievements
+						- Future Outlook
+					</textarea>
+				</section>
+
+				<section>
+					<h2>Financial Highlights</h2>
+					<ul>
+						<li class="fragment">Revenue: $1.2B (up 15% YoY)</li>
+						<li class="fragment">Net Profit: $250M (up 20% YoY)</li>
+						<li class="fragment">EPS: $1.25 (up 18% YoY)</li>
+					</ul>
+				</section>
+
+				<section>
+					<h2>Code Sample</h2>
+					<pre><code data-line-numbers="1-3|5-7">
+						function calculateGrowth(current, previous) {
+						  return ((current - previous) / previous) * 100;
+						}
+
+						const revenueGrowth = calculateGrowth(1.2, 1.04);
+						console.log(`Revenue growth is ${revenueGrowth.toFixed(2)}%`);
+					</code></pre>
+				</section>
+
+				<section>
+					<h2>Black-Scholes Formula</h2>
+					<p>
+						The Black-Scholes formula is a mathematical model for the dynamics of a financial market containing derivative investment instruments.
+					</p>
+					<p>
+						\[ C(S, t) = N(d_1)S - N(d_2)Ke^{-r(T-t)} \]
+					</p>
+					<aside class="notes">
+						Explain the variables in the Black-Scholes formula:
+						<ul>
+							<li>C: Call option price</li>
+							<li>S: Current stock price</li>
+							<li>K: Strike price</li>
+							<li>r: Risk-free interest rate</li>
+							<li>T-t: Time to maturity</li>
+							<li>N: Cumulative distribution function of the standard normal distribution</li>
+						</ul>
+					</aside>
+				</section>
+			</div>
+		</div>
+
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/reveal.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/plugin/notes/notes.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/plugin/markdown/markdown.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/plugin/highlight/highlight.min.js"></script>
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.3.1/plugin/math/math.js"></script>
+		<script>
+			// More info about initialization & config:
+			// - https://revealjs.com/initialization/
+			// - https://revealjs.com/config/
+			Reveal.initialize({
+				hash: true,
+
+				// Learn about plugins: https://revealjs.com/plugins/
+				plugins: [ RevealMarkdown, RevealHighlight, RevealNotes, RevealMath.KaTeX ]
+			});
+		</script>
+	</body>
+</html>
